@@ -1,0 +1,7 @@
+.prisma
+.node_modules
+.package-lock.json
+starter-kit/.next*
+starter-kit/prisma
+starter-kit/node_modules
+starter-kit/package-lock.json
